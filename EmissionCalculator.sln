@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EmissionCalculator", "EmissionCalculator\EmissionCalculator.csproj", "{222ED039-06F1-406B-81D9-12FF25B0157B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmissionCalculatorApp", "EmissionCalculatorApp\EmissionCalculatorApp.csproj", "{EE8FF21B-F55B-496E-939E-65A6468C7EC6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{222ED039-06F1-406B-81D9-12FF25B0157B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{222ED039-06F1-406B-81D9-12FF25B0157B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{222ED039-06F1-406B-81D9-12FF25B0157B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{222ED039-06F1-406B-81D9-12FF25B0157B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE8FF21B-F55B-496E-939E-65A6468C7EC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE8FF21B-F55B-496E-939E-65A6468C7EC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE8FF21B-F55B-496E-939E-65A6468C7EC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE8FF21B-F55B-496E-939E-65A6468C7EC6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA632918-7F3E-44FE-98D3-FB50B55F5CF6}
+	EndGlobalSection
+EndGlobal
